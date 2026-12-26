@@ -148,7 +148,7 @@
     "playwright": "^1.66.0",
     "prettier": "^3.10.3",
     "terser": "5.51.4",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "typescript5": "npm:typescript@^5.9.3",
     "typescript6": "npm:typescript@^6.0.3"
   },
